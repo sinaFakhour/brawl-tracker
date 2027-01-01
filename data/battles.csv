@@ -274,3 +274,21 @@ battle_time,mode,map,type,result,rank,trophy_change,brawler,power,brawler_trophi
 20270101T160953.000Z,brawlBall,Triple Dribble,soloRanked,defeat,,0,KIT,11,10,159,False
 20270101T161224.000Z,hotZone,Ring of Fire,soloRanked,defeat,,0,KIT,11,10,99,False
 20270101T161448.000Z,bounty,Hideout,soloRanked,defeat,,0,KIT,11,10,54,False
+20270101T204254.000Z,gemGrab,Hard Rock Mine,soloRanked,victory,,0,KIT,11,10,115,True
+20270101T204518.000Z,bounty,Dry Season,soloRanked,victory,,0,KIT,11,10,84,False
+20270101T204847.000Z,heist,Bridge Too Far,soloRanked,defeat,,0,KIT,11,10,150,False
+20270101T205143.000Z,bounty,Dry Season,soloRanked,victory,,0,KIT,11,10,108,False
+20270101T205410.000Z,hotZone,Dueling Beetles,soloRanked,defeat,,0,KIT,11,10,75,False
+20270101T205620.000Z,heist,Hot Potato,soloRanked,victory,,0,DOUG,11,10,63,True
+20270101T205912.000Z,hotZone,Parallel Plays,soloRanked,defeat,,0,DOUG,11,10,97,False
+20270101T210206.000Z,hotZone,Open Business,soloRanked,defeat,,0,KIT,11,10,101,False
+20270101T210441.000Z,hotZone,Dueling Beetles,soloRanked,victory,,0,DOUG,11,10,81,True
+20270101T214010.000Z,heist,Kaboom Canyon,soloRanked,victory,,0,KIT,11,10,111,False
+20270101T214356.000Z,hotZone,Ring of Fire,soloRanked,defeat,,0,KIT,11,10,155,True
+20270101T214616.000Z,knockout,Belle's Rock,soloRanked,victory,,0,KIT,11,10,81,True
+20270101T214926.000Z,hotZone,Dueling Beetles,soloRanked,defeat,,0,DOUG,11,10,121,False
+20270101T215320.000Z,gemGrab,Gem Fort,soloRanked,defeat,,0,LEON,11,10,177,False
+20270101T215534.000Z,brawlBall,Center Stage,soloRanked,victory,,0,KIT,11,10,74,False
+20270101T215758.000Z,brawlBall,Triple Dribble,soloRanked,defeat,,0,KIT,11,10,74,False
+20270101T220043.000Z,hotZone,Open Business,soloRanked,defeat,,0,KIT,11,10,90,False
+20270101T220235.000Z,brawlBall,Center Stage,soloRanked,defeat,,0,CLANCY,11,10,45,False
