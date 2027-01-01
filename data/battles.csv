@@ -249,3 +249,28 @@ battle_time,mode,map,type,result,rank,trophy_change,brawler,power,brawler_trophi
 20261231T163553.000Z,duoShowdown,Starfruit Supernova,ranked,,1,7,KIT,11,2748,,
 20261231T163818.000Z,duoShowdown,Starfruit Supernova,ranked,,3,-2,KIT,11,2755,,
 20261231T164057.000Z,duoShowdown,Starfruit Supernova,ranked,,5,-10,KIT,11,2753,,
+20270101T151055.000Z,bounty,Dry Season,soloRanked,victory,,0,KIT,11,9,57,False
+20270101T151257.000Z,brawlBall,Pinball Dreams,soloRanked,defeat,,0,KIT,11,9,87,False
+20270101T151612.000Z,brawlBall,Pinball Dreams,soloRanked,defeat,,0,KIT,11,9,161,False
+20270101T151913.000Z,heist,Safe Zone,soloRanked,victory,,0,KIT,11,9,60,False
+20270101T152140.000Z,knockout,Flaring Phoenix,soloRanked,defeat,,0,KIT,11,9,104,False
+20270101T152302.000Z,knockout,Out in the Open,soloRanked,victory,,0,KIT,11,9,47,False
+20270101T152454.000Z,heist,Kaboom Canyon,soloRanked,victory,,0,KIT,11,9,72,False
+20270101T152631.000Z,brawlBall,Pinball Dreams,soloRanked,victory,,0,KIT,11,9,50,True
+20270101T152847.000Z,hotZone,Parallel Plays,soloRanked,defeat,,0,KIT,11,9,82,False
+20270101T153046.000Z,bounty,Hideout,soloRanked,defeat,,0,KIT,11,9,75,False
+20270101T153256.000Z,knockout,New Horizons,soloRanked,victory,,0,KIT,11,9,94,True
+20270101T153526.000Z,heist,Bridge Too Far,soloRanked,victory,,0,KIT,11,9,99,False
+20270101T153837.000Z,bounty,Hideout,soloRanked,victory,,0,KIT,11,10,76,True
+20270101T154044.000Z,bounty,Dry Season,soloRanked,defeat,,0,KIT,11,10,65,False
+20270101T154323.000Z,knockout,Out in the Open,soloRanked,victory,,0,CROW,11,10,98,False
+20270101T154556.000Z,heist,Hot Potato,soloRanked,defeat,,0,JACKY,11,10,94,False
+20270101T154811.000Z,bounty,Hideout,soloRanked,victory,,0,KIT,11,10,69,False
+20270101T155210.000Z,gemGrab,Hard Rock Mine,soloRanked,victory,,0,CROW,11,10,106,False
+20270101T155640.000Z,heist,Safe Zone,soloRanked,defeat,,0,KIT,11,10,150,False
+20270101T155948.000Z,hotZone,Open Business,soloRanked,defeat,,0,KIT,11,10,131,False
+20270101T160311.000Z,heist,Bridge Too Far,soloRanked,victory,,0,KIT,11,10,142,True
+20270101T160610.000Z,knockout,Belle's Rock,soloRanked,defeat,,0,KIT,11,10,110,False
+20270101T160953.000Z,brawlBall,Triple Dribble,soloRanked,defeat,,0,KIT,11,10,159,False
+20270101T161224.000Z,hotZone,Ring of Fire,soloRanked,defeat,,0,KIT,11,10,99,False
+20270101T161448.000Z,bounty,Hideout,soloRanked,defeat,,0,KIT,11,10,54,False
